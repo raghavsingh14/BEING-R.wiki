@@ -33,3 +33,4 @@ This rover consist of five modules of Embedded Intelligence.
 4.) Obstacle Detection and Identification : It helps in detecting obstacles in between the paths and then they navigate themselves for the proper path.
 
 5.) Weather Predictor: It is an amazing module of this project which is based on the Naive Bayes as well as on Machine Learning. It helps in weather forecasting of last seven days which helps in analyzing the weather of next days and alert for reserving power.
+
