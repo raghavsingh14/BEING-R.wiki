@@ -1,4 +1,4 @@
-> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > # **BEING-R**
+                                                                   # **BEING-R**
 
 This is a Robotic project. BEING-R is termed as _Biological Equivalent Intelligence Naive Generation - Rover_. It is an autonomous rover which can perform various tasks which are biologically similiar to the Human Activities. These activities performed with the help of intelligence modules embedded in it.
 
