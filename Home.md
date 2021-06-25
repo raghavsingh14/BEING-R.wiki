@@ -1,8 +1,8 @@
-                                                                   # **BEING-R**
+                                                                    **BEING-R**
 
 This is a Robotic project. BEING-R is termed as _Biological Equivalent Intelligence Naive Generation - Rover_. It is an autonomous rover which can perform various tasks which are biologically similiar to the Human Activities. These activities performed with the help of intelligence modules embedded in it.
 
-**#Hardwares Required:**
+**Hardwares Required:**
 
 1.) Raspberry Pi 3B+: It is a Microprocessor(or Mini CPU).
 
@@ -20,7 +20,7 @@ This is a Robotic project. BEING-R is termed as _Biological Equivalent Intellige
 
 8.) 3-Wheeled Chassis: It is the base of our rover on which all the other hardwares will be implemented.
 
-**# Information Regarding its Embedded Intelligence:**
+**Information Regarding its Embedded Intelligence:**
 
 This rover consist of five modules of Embedded Intelligence.
 
